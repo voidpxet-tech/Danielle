@@ -1,10 +1,9 @@
-```html
 <!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Holly Jolly Christmas 🎄✨</title>
+  <title>Feliz Navidad · D&amp;V 🎄✨</title>
   <style>
     :root {
       --bg-pine-top: #122B22;
@@ -32,9 +31,7 @@
       -webkit-tap-highlight-color: transparent;
     }
 
-    html {
-      scroll-behavior: smooth;
-    }
+    html { scroll-behavior: smooth; }
 
     body {
       margin: 0;
@@ -47,11 +44,8 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    .serif {
-      font-family: Georgia, "Times New Roman", Times, serif;
-    }
+    .serif { font-family: Georgia, "Times New Roman", Times, serif; }
 
-    /* Fullscreen ambient snow/gold sparkles & confetti canvases */
     #snow-canvas,
     #confetti-canvas {
       position: fixed;
@@ -64,7 +58,6 @@
     #snow-canvas { z-index: 1; }
     #confetti-canvas { z-index: 120; }
 
-    /* Floating Audio Toggle Button */
     .audio-btn {
       position: fixed;
       top: 16px;
@@ -86,10 +79,7 @@
 
     .audio-btn:hover { transform: scale(1.06); background: rgba(139, 30, 36, 0.92); }
     .audio-btn:active { transform: scale(0.95); }
-
-    .audio-btn.playing {
-      animation: goldPulse 2s infinite;
-    }
+    .audio-btn.playing { animation: goldPulse 2s infinite; }
 
     @keyframes goldPulse {
       0% { box-shadow: 0 0 0 0 rgba(201, 162, 75, 0.55); }
@@ -97,7 +87,6 @@
       100% { box-shadow: 0 0 0 0 rgba(201, 162, 75, 0); }
     }
 
-    /* Primary Festive Red & Gold Button */
     .btn-festive {
       display: inline-flex;
       align-items: center;
@@ -126,11 +115,8 @@
       box-shadow: 0 14px 30px -8px rgba(0, 0, 0, 0.55), 0 0 14px rgba(201, 162, 75, 0.28);
     }
 
-    .btn-festive:active {
-      transform: scale(0.97);
-    }
+    .btn-festive:active { transform: scale(0.97); }
 
-    /* Shared eyebrow text */
     .eyebrow {
       font-size: 10.5px;
       font-weight: 700;
@@ -140,13 +126,9 @@
       margin: 0 0 10px;
     }
 
-    .eyebrow-light {
-      color: var(--gold-light);
-    }
+    .eyebrow-light { color: var(--gold-light); }
 
-    /* =========================================
-       1. COVER / ENVELOPE SCREEN
-       ========================================= */
+    /* Portada */
     #cover-screen {
       position: fixed;
       inset: 0;
@@ -263,9 +245,7 @@
       margin: 0 0 30px;
     }
 
-    /* =========================================
-       MAIN CONTENT
-       ========================================= */
+    /* Contenido principal */
     #main-content {
       display: none;
       position: relative;
@@ -307,9 +287,7 @@
       line-height: 1.55;
     }
 
-    /* =========================================
-       SECTION 1: 3D FLIPPABLE POLAROIDS
-       ========================================= */
+    /* Polaroids 3D */
     .polaroid-stack {
       display: flex;
       flex-direction: column;
@@ -331,9 +309,7 @@
       cursor: pointer;
     }
 
-    .flip-card.is-flipped {
-      transform: rotateY(180deg);
-    }
+    .flip-card.is-flipped { transform: rotateY(180deg); }
 
     .flip-face {
       position: absolute;
@@ -426,7 +402,6 @@
       color: var(--wine-red);
     }
 
-    /* Decorative Festive Divider */
     .divider {
       display: flex;
       align-items: center;
@@ -441,13 +416,9 @@
       background: linear-gradient(90deg, transparent, var(--gold));
     }
 
-    .divider-line.right {
-      background: linear-gradient(90deg, var(--gold), transparent);
-    }
+    .divider-line.right { background: linear-gradient(90deg, var(--gold), transparent); }
 
-    /* =========================================
-       SECTION 2: INTERACTIVE GIFT CARDS
-       ========================================= */
+    /* Regalos */
     .gifts-stack {
       display: flex;
       flex-direction: column;
@@ -469,14 +440,8 @@
       color: var(--ink);
     }
 
-    .gift-card:not(.locked):hover {
-      transform: translateY(-2px);
-      border-color: var(--wine-red);
-    }
-
-    .gift-card:not(.locked):active {
-      transform: scale(0.985);
-    }
+    .gift-card:not(.locked):hover { transform: translateY(-2px); border-color: var(--wine-red); }
+    .gift-card:not(.locked):active { transform: scale(0.985); }
 
     .gift-card.locked {
       opacity: 0.7;
@@ -489,9 +454,7 @@
       background: linear-gradient(180deg, #FFFDF8 0%, #F5EBD6 100%);
     }
 
-    .gift-card.just-unlocked {
-      animation: unlockPop 0.9s ease;
-    }
+    .gift-card.just-unlocked { animation: unlockPop 0.9s ease; }
 
     @keyframes unlockPop {
       0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(201, 162, 75, 0.75); }
@@ -520,10 +483,7 @@
       box-shadow: 0 3px 10px rgba(139, 30, 36, 0.35);
     }
 
-    .gift-corner-badge.lock-badge {
-      background: #E8DFCE;
-      color: #6B5F50;
-    }
+    .gift-corner-badge.lock-badge { background: #E8DFCE; color: #6B5F50; }
 
     .gift-title {
       font-family: Georgia, serif;
@@ -541,9 +501,7 @@
       margin: 0;
     }
 
-    /* =========================================
-       MODALS (GIFT & CUSTOMIZE)
-       ========================================= */
+    /* Modales */
     .modal-backdrop {
       position: fixed;
       inset: 0;
@@ -557,9 +515,7 @@
       -webkit-backdrop-filter: blur(7px);
     }
 
-    .modal-backdrop.open {
-      display: flex;
-    }
+    .modal-backdrop.open { display: flex; }
 
     .modal-card {
       width: 100%;
@@ -621,7 +577,6 @@
       margin: 0 0 26px;
     }
 
-    /* Customize Modal */
     .drawer-card {
       width: 100%;
       max-width: 440px;
@@ -693,11 +648,6 @@
       outline: none;
     }
 
-    .field-input:focus,
-    .field-textarea:focus {
-      border-color: var(--wine-red);
-    }
-
     .file-btn {
       font-size: 11px;
       font-weight: 700;
@@ -706,7 +656,6 @@
       cursor: pointer;
     }
 
-    /* Footer */
     .footer {
       margin-top: 64px;
       padding-top: 24px;
@@ -739,14 +688,9 @@
       transition: background 0.2s ease, border-color 0.2s ease;
     }
 
-    .customize-btn:hover {
-      background: rgba(139, 30, 36, 0.85);
-      border-color: var(--gold-light);
-    }
+    .customize-btn:hover { background: rgba(139, 30, 36, 0.85); border-color: var(--gold-light); }
 
-    /* =========================================
-       SECTION 3: GIFT #3 SCRATCH, REVEAL & CERT
-       ========================================= */
+    /* Regalo #3 */
     #gift3-experience {
       display: none;
       margin-top: 56px;
@@ -754,9 +698,7 @@
       animation: modalIn 0.5s ease;
     }
 
-    #gift3-experience.visible {
-      display: block;
-    }
+    #gift3-experience.visible { display: block; }
 
     .scratch-stage {
       text-align: center;
@@ -817,12 +759,6 @@
       font-size: 13px;
       letter-spacing: 0.04em;
       cursor: pointer;
-      transition: color 0.2s ease, border-color 0.2s ease;
-    }
-
-    .reveal-link:hover {
-      color: #FFFFFF;
-      border-color: #FFFFFF;
     }
 
     .reveal-card {
@@ -839,9 +775,7 @@
       animation: modalIn 0.5s ease;
     }
 
-    .reveal-card.visible {
-      display: block;
-    }
+    .reveal-card.visible { display: block; }
 
     .reveal-card-inner {
       border: 1px solid rgba(139, 30, 36, 0.28);
@@ -867,7 +801,6 @@
       margin: 0 auto 8px;
     }
 
-    /* Official Certificate & Final Announcement */
     #certificate-section {
       display: none;
       margin-top: 40px;
@@ -875,95 +808,8 @@
       animation: modalIn 0.55s ease;
     }
 
-    #certificate-section.visible {
-      display: block;
-    }
+    #certificate-section.visible { display: block; }
 
-    .cert-outer {
-      width: 100%;
-      border-radius: 26px;
-      padding: 12px;
-      background: var(--card-cream);
-      border: 1.5px solid var(--gold);
-      box-shadow: var(--shadow-card);
-      color: var(--ink);
-      text-align: center;
-    }
-
-    .cert-inner {
-      border: 1px solid rgba(201, 162, 75, 0.55);
-      border-radius: 18px;
-      padding: 34px 22px 30px;
-      background: radial-gradient(circle at top center, rgba(201, 162, 75, 0.1), transparent 58%), var(--card-cream);
-    }
-
-    .cert-names {
-      font-family: Georgia, serif;
-      font-style: italic;
-      font-weight: 400;
-      font-size: 30px;
-      line-height: 1.2;
-      color: var(--wine-red);
-      margin: 10px 0 8px;
-    }
-
-    .cert-badge {
-      display: inline-block;
-      font-size: 10px;
-      font-weight: 700;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: var(--gold-dark);
-      margin: 0 0 18px;
-    }
-
-    .cert-rule {
-      width: 56px;
-      height: 1px;
-      background: var(--gold);
-      margin: 0 auto 18px;
-      opacity: 0.65;
-    }
-
-    .cert-duty {
-      font-size: 13.5px;
-      line-height: 1.65;
-      color: var(--ink-muted);
-      max-width: 295px;
-      margin: 0 auto 24px;
-    }
-
-    .btn-accept {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 12px 24px;
-      border-radius: 999px;
-      border: 1.5px solid var(--gold);
-      background: #FFFDF8;
-      color: var(--wine-red);
-      font-size: 10.5px;
-      font-weight: 700;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      cursor: pointer;
-      transition: all 0.25s ease;
-    }
-
-    .btn-accept:hover {
-      background: var(--card-cream-soft);
-      transform: translateY(-1px);
-    }
-
-    .btn-accept.accepted {
-      background: linear-gradient(135deg, #A9232C 0%, var(--wine-red) 60%, var(--wine-red-dark) 100%);
-      color: #FBF6EC;
-      border-color: var(--gold-light);
-      box-shadow: 0 10px 22px -8px rgba(139, 30, 36, 0.45);
-    }
-
-    /* Final Announcement Card */
     .announce-outer {
       width: 100%;
       margin-top: 28px;
@@ -1048,20 +894,12 @@
       letter-spacing: 0.08em;
       cursor: pointer;
     }
-
-    .restart-link:hover {
-      color: #FFFFFF;
-      border-color: #FFFFFF;
-    }
   </style>
 </head>
 <body>
-
-  <!-- Ambient snowflakes/gold sparkles & confetti canvases -->
   <canvas id="snow-canvas" aria-hidden="true"></canvas>
   <canvas id="confetti-canvas" aria-hidden="true"></canvas>
 
-  <!-- 1. Floating Music Button -->
   <button id="audio-toggle" class="audio-btn" type="button" aria-label="Activar o desactivar música" title="Música navideña suave">
     <svg id="icon-muted" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
       <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
@@ -1075,18 +913,15 @@
     </svg>
   </button>
 
-  <!-- 2. Cover / Envelope Screen -->
   <section id="cover-screen" aria-label="Portada">
     <div class="envelope-outer">
       <div class="envelope-inner">
-        <!-- Decorative SVG Holly Sprigs -->
         <svg class="corner-holly top-left" width="52" height="52" viewBox="0 0 64 64" fill="none" aria-hidden="true">
           <path d="M12 24 C18 12, 30 14, 34 22 C24 26, 18 30, 12 24 Z" fill="#1E4D3B" stroke="#122B22" stroke-width="1.2"/>
           <path d="M24 12 C34 10, 42 18, 36 28 C28 24, 24 20, 24 12 Z" fill="#2A624B" stroke="#122B22" stroke-width="1.2"/>
           <circle cx="24" cy="24" r="4" fill="#9E1B24"/>
           <circle cx="31" cy="26" r="3.6" fill="#8B1E24"/>
           <circle cx="26" cy="31" r="3.4" fill="#B5222C"/>
-          <circle cx="23" cy="23" r="1" fill="#FFD6D8" fill-opacity="0.7"/>
         </svg>
         <svg class="corner-holly top-right" width="52" height="52" viewBox="0 0 64 64" fill="none" aria-hidden="true">
           <path d="M12 24 C18 12, 30 14, 34 22 C24 26, 18 30, 12 24 Z" fill="#1E4D3B" stroke="#122B22" stroke-width="1.2"/>
@@ -1094,7 +929,6 @@
           <circle cx="24" cy="24" r="4" fill="#9E1B24"/>
           <circle cx="31" cy="26" r="3.6" fill="#8B1E24"/>
           <circle cx="26" cy="31" r="3.4" fill="#B5222C"/>
-          <circle cx="23" cy="23" r="1" fill="#FFD6D8" fill-opacity="0.7"/>
         </svg>
 
         <svg class="envelope-flap" viewBox="0 0 360 120" preserveAspectRatio="none" aria-hidden="true">
@@ -1119,10 +953,7 @@
     </div>
   </section>
 
-  <!-- Main Content (revealed when envelope opens) -->
   <main id="main-content">
-
-    <!-- 3. Section 1: Recuerdos / Nuestros momentos -->
     <section id="recuerdos">
       <header class="section-header">
         <p class="eyebrow eyebrow-light">RECUERDOS</p>
@@ -1147,50 +978,45 @@
       <span class="divider-line right"></span>
     </div>
 
-    <!-- 4. Section 2: Bajo el árbol / Tres detalles para ustedes -->
     <section id="regalos">
       <header class="section-header">
         <p class="eyebrow eyebrow-light">BAJO EL ÁRBOL</p>
-        <h2 class="section-title">Tres detalles para ustedes</h2>
-        <p class="section-sub">Abran los dos primeros para desbloquear el último</p>
+        <h2 class="section-title">Tres detalles para ti</h2>
+        <p class="section-sub">Guarda los dos primeros para desbloquear el último</p>
       </header>
 
       <div id="gifts-list" class="gifts-stack"></div>
     </section>
 
-    <!-- 4B. Gift #3 Interactive Reveal Experience (Scratch -> Reveal -> Certificate -> Announcement) -->
     <section id="gift3-experience" aria-label="Sorpresa final">
-      <!-- Step A: Scratch Card -->
       <div id="scratch-stage" class="scratch-stage">
         <p class="eyebrow eyebrow-light">REGALO #3</p>
-        <h2 class="section-title" style="margin-bottom:22px;">Raspen aquí ✨</h2>
+        <h2 class="section-title" style="margin-bottom:22px;">Raspa aquí ✨</h2>
 
         <div class="scratch-wrapper">
           <div class="scratch-underlay">
             <p class="eyebrow" style="margin-bottom:6px;">SORPRESA DE NAVIDAD</p>
-            <p id="underlay-headline" class="serif" style="font-size:26px; color:var(--wine-red); margin:0 0 6px;">¡Ascendidos a tíos! 🎁👶🤍</p>
+            <p id="underlay-headline" class="serif" style="font-size:26px; color:var(--wine-red); margin:0 0 6px;">¡Sorpresa! Nos vamos de viaje.</p>
             <p style="font-size:12px; color:var(--ink-muted); margin:0;">¡Sigue descubriendo abajo!</p>
           </div>
           <canvas id="scratch-canvas" aria-label="Tarjeta para raspar"></canvas>
         </div>
 
         <button id="reveal-instant-btn" class="reveal-link" type="button">
-          O toquen aquí para revelar ✨
+          O toca aquí para revelar ✨
         </button>
       </div>
 
-      <!-- Step B: Reveal Card -->
       <div id="reveal-card" class="reveal-card">
         <div class="reveal-card-inner">
           <p class="eyebrow" style="margin-bottom:6px;">SORPRESA DE NAVIDAD</p>
           <h3 id="reveal-headline-el" class="reveal-headline">¡Sorpresa! Nos vamos de viaje.</h3>
           <p id="reveal-message-el" class="reveal-message">
-            Siempre he querido hacer un viaje contigo, y que mejor qué iniciar un 2027 de esa forma? ¿El destino? Tú lo eliges, yo te sigo hasta el fin del mundo.
+            Siempre he querido hacer un viaje contigo, y qué mejor que iniciar un 2027 de esa forma? ¿El destino? Tú lo eliges, yo te sigo hasta el fin del mundo.
           </p>
         </div>
       </div>
 
-      <!-- Step C: Final Trip Photo Card -->
       <div id="certificate-section">
         <div class="announce-outer">
           <div class="announce-inner">
@@ -1220,23 +1046,17 @@
       </div>
     </section>
 
-    <!-- 5. Footer & Photo Preview Helper -->
     <footer class="footer">
       <p class="footer-note">Con todo mi cariño, ¡Feliz Navidad! 🎄</p>
       <p style="font-size:11px; color:var(--text-on-pine-muted); margin:0 0 12px; line-height:1.5;">
         Coloca junto a <code>index.html</code>: <strong>foto1.jpg</strong>, <strong>foto2.jpg</strong>, <strong>foto3.jpg</strong> y <strong>viaje.jpg</strong>.
       </p>
       <button id="open-customize-btn" class="customize-btn" type="button">
-        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M12 20h9"></path>
-          <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
-        </svg>
         Subir/reemplazar fotos (solo vista previa)
       </button>
     </footer>
   </main>
 
-  <!-- Gift Modal -->
   <div id="gift-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="gift-modal-title">
     <div class="modal-card">
       <div class="modal-inner">
@@ -1251,7 +1071,6 @@
     </div>
   </div>
 
-  <!-- Customize Modal -->
   <div id="customize-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Personalizar tarjeta">
     <div class="drawer-card">
       <div class="drawer-header">
@@ -1270,7 +1089,7 @@
               <input id="inp-initials" class="field-input" type="text" maxlength="5" />
             </div>
             <div>
-              <label class="field-label" for="inp-names">Nombres</label>
+              <label class="field-label" for="inp-names">Nombre</label>
               <input id="inp-names" class="field-input" type="text" />
             </div>
           </div>
@@ -1281,7 +1100,6 @@
         </div>
 
         <div id="custom-polaroids-fields" style="display:flex; flex-direction:column; gap:12px;"></div>
-        <div id="custom-gifts-fields" style="display:flex; flex-direction:column; gap:12px;"></div>
         <div id="custom-gift3-fields" style="display:flex; flex-direction:column; gap:12px;"></div>
       </div>
 
@@ -1297,9 +1115,6 @@
     document.addEventListener('DOMContentLoaded', function () {
       'use strict';
 
-      /* -----------------------------------------
-         STATE
-         ----------------------------------------- */
       var state = {
         initials: 'D&V',
         eyebrow: 'FELIZ NAVIDAD 🎄✨',
@@ -1329,7 +1144,7 @@
             caption: 'Tu apoyo incondicional',
             badge: '03 · GIRAR',
             backLabel: 'RECUERDO 03',
-            backText: 'Pocas veces te lo digo, pero apreció bastante el que te encuentres conmigo ahora y que pese a todo, sigas aconsejandome y buscando lo mejor para mí.',
+            backText: 'Pocas veces te lo digo, pero aprecio bastante el que te encuentres conmigo ahora y que pese a todo, sigas aconsejandome y buscando lo mejor para mí.',
             imageUrl: 'foto3.jpg',
             palette: ['#243E34', '#10201A', '#EBD49A']
           }
@@ -1362,7 +1177,7 @@
         ],
         gift3: {
           revealHeadline: '¡Sorpresa! Nos vamos de viaje.',
-          revealMessage: 'Siempre he querido hacer un viaje contigo, y que mejor qué iniciar un 2027 de esa forma? ¿El destino? Tú lo eliges, yo te sigo hasta el fin del mundo.',
+          revealMessage: 'Siempre he querido hacer un viaje contigo, y qué mejor que iniciar un 2027 de esa forma? ¿El destino? Tú lo eliges, yo te sigo hasta el fin del mundo.',
           babyHeadline: '¡Nos vamos de viaje! ✈️',
           babySub: 'PRÓXIMAMENTE · 2027 ✨',
           photoUrl: 'viaje.jpg',
@@ -1376,9 +1191,6 @@
       var isScratching = false;
       var scratchCheckCounter = 0;
 
-      /* -----------------------------------------
-         DOM REFS
-         ----------------------------------------- */
       var coverScreen = document.getElementById('cover-screen');
       var mainContent = document.getElementById('main-content');
       var openBtn = document.getElementById('open-btn');
@@ -1389,9 +1201,7 @@
       var scratchCtx = scratchCanvas.getContext('2d');
       var revealInstantBtn = document.getElementById('reveal-instant-btn');
       var revealCard = document.getElementById('reveal-card');
-      var goCertBtn = document.getElementById('go-cert-btn');
       var certificateSection = document.getElementById('certificate-section');
-      var acceptPromoBtn = document.getElementById('accept-promo-btn');
       var restartBtn = document.getElementById('restart-btn');
 
       var giftModal = document.getElementById('gift-modal');
@@ -1407,33 +1217,29 @@
       var iconMuted = document.getElementById('icon-muted');
       var iconPlaying = document.getElementById('icon-playing');
 
-      /* -----------------------------------------
-         FESTIVE SVG ARTWORK HELPERS
-         ----------------------------------------- */
+      function escapeAttr(str) {
+        return String(str).replace(/"/g, '&quot;');
+      }
+
+      function escapeHtml(str) {
+        return String(str).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+      }
+
       function memoryPlaceholderSVG(palette, num) {
         var bg1 = palette[0], bg2 = palette[1], accent = palette[2];
-        var icon = '';
-        if (num === '01') {
-          icon = '<polygon points="200,112 248,200 152,200" fill="#1F5942" stroke="' + accent + '" stroke-width="2"/>' +
-                 '<polygon points="200,148 260,242 140,242" fill="#174533" stroke="' + accent + '" stroke-width="2"/>' +
-                 '<rect x="190" y="242" width="20" height="24" rx="2" fill="#6E4B2A"/>' +
-                 '<circle cx="200" cy="108" r="7" fill="#EBD49A"/>' +
-                 '<circle cx="182" cy="182" r="4.5" fill="#C92A35"/>' +
-                 '<circle cx="218" cy="212" r="4.5" fill="#EBD49A"/>' +
-                 '<circle cx="176" cy="224" r="4" fill="#EBD49A"/>';
-        } else if (num === '02') {
-          icon = '<path d="M160 184 H232 V218 C232 238 216 250 196 250 C176 250 160 238 160 218 Z" fill="#FBF6EC" fill-opacity="0.92"/>' +
-                 '<path d="M232 194 H244 C252 194 258 200 258 208 C258 216 252 222 244 222 H232" fill="none" stroke="#FBF6EC" stroke-width="6" stroke-linecap="round"/>' +
-                 '<path d="M180 166 Q184 152 178 140" fill="none" stroke="' + accent + '" stroke-width="3" stroke-linecap="round" opacity="0.8"/>' +
-                 '<path d="M198 164 Q202 148 196 136" fill="none" stroke="' + accent + '" stroke-width="3" stroke-linecap="round" opacity="0.8"/>' +
-                 '<path d="M214 166 Q218 152 212 140" fill="none" stroke="' + accent + '" stroke-width="3" stroke-linecap="round" opacity="0.8"/>' +
+        return '<svg viewBox="0 0 400 420" preserveAspectRatio="xMidYMid slice">' +
+          '<rect width="400" height="420" fill="' + bg1 + '"/>' +
+          '<circle cx="200" cy="195" r="115" fill="' + bg2 + '" stroke="' + accent + '" stroke-opacity="0.45" stroke-width="2"/>' +
+          '<text x="200" y="210" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="44" fill="' + accent + '">' + escapeHtml(num) + '</text>' +
+          '<text x="200" y="345" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#FBF6EC" fill-opacity="0.85">foto' + escapeHtml(num) + '.jpg</text>' +
+          '</svg>';
+      }
+
       function tripWindowSVG() {
         return '<svg viewBox="0 0 400 420" preserveAspectRatio="xMidYMid slice">' +
-          '<defs>' +
-            '<linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">' +
-              '<stop offset="0%" stop-color="#1E4A39"/><stop offset="60%" stop-color="#C9A24B"/><stop offset="100%" stop-color="#FBF6EC"/>' +
-            '</linearGradient>' +
-          '</defs>' +
+          '<defs><linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">' +
+          '<stop offset="0%" stop-color="#1E4A39"/><stop offset="60%" stop-color="#C9A24B"/><stop offset="100%" stop-color="#FBF6EC"/>' +
+          '</linearGradient></defs>' +
           '<rect width="400" height="420" fill="#132C23"/>' +
           '<rect x="64" y="46" width="272" height="328" rx="136" fill="url(#skyGrad)" stroke="#C9A24B" stroke-width="6"/>' +
           '<path d="M90 295 Q200 265 310 295 L310 356 L90 356 Z" fill="#FBF6EC" fill-opacity="0.72"/>' +
@@ -1455,66 +1261,6 @@
           '</svg>';
       }
 
-      function babyAnnouncementSVG() {
-        return '<svg viewBox="0 0 400 420" preserveAspectRatio="xMidYMid slice">' +
-          '<defs>' +
-            '<linearGradient id="roomBg" x1="0" y1="0" x2="0" y2="1">' +
-              '<stop offset="0%" stop-color="#1A3B2E"/><stop offset="100%" stop-color="#0D2018"/>' +
-            '</linearGradient>' +
-            '<radialGradient id="treeGlow" cx="50%" cy="35%" r="55%">' +
-              '<stop offset="0%" stop-color="#EBD49A" stop-opacity="0.32"/>' +
-              '<stop offset="100%" stop-color="#EBD49A" stop-opacity="0"/>' +
-            '</radialGradient>' +
-          '</defs>' +
-          '<rect width="400" height="420" fill="url(#roomBg)"/>' +
-          '<circle cx="230" cy="150" r="170" fill="url(#treeGlow)"/>' +
-          /* Floor */
-          '<rect x="0" y="310" width="400" height="110" fill="#E8DCC6" fill-opacity="0.95"/>' +
-          '<line x1="0" y1="310" x2="400" y2="310" stroke="#C9A24B" stroke-width="2" opacity="0.5"/>' +
-          /* Christmas Tree */
-          '<polygon points="240,48 168,148 312,148" fill="#1E523D" stroke="#0F2D21" stroke-width="1.5"/>' +
-          '<polygon points="240,94 148,210 332,210" fill="#174432" stroke="#0F2D21" stroke-width="1.5"/>' +
-          '<polygon points="240,152 128,284 352,284" fill="#123828" stroke="#0F2D21" stroke-width="1.5"/>' +
-          '<rect x="224" y="284" width="32" height="32" fill="#5A3921"/>' +
-          /* Tree Star */
-          '<path d="M240 28 L244 39 L256 40 L247 47 L250 58 L240 51 L230 58 L233 47 L224 40 L236 39 Z" fill="#EBD49A"/>' +
-          /* Ornaments */
-          '<circle cx="212" cy="134" r="7" fill="#9E1B24"/><circle cx="268" cy="166" r="8" fill="#EBD49A"/>' +
-          '<circle cx="196" cy="196" r="8" fill="#C9A24B"/><circle cx="240" cy="212" r="7.5" fill="#9E1B24"/>' +
-          '<circle cx="288" cy="240" r="8" fill="#9E1B24"/><circle cx="176" cy="252" r="7" fill="#EBD49A"/>' +
-          '<circle cx="222" cy="264" r="6" fill="#EBD49A"/><circle cx="312" cy="268" r="6.5" fill="#C9A24B"/>' +
-          /* Gift Boxes */
-          '<rect x="44" y="274" width="66" height="58" rx="4" fill="#1E523D" stroke="#C9A24B" stroke-width="1.5"/>' +
-          '<rect x="71" y="274" width="12" height="58" fill="#9E1B24"/>' +
-          '<rect x="292" y="280" width="70" height="56" rx="4" fill="#8B1E24" stroke="#EBD49A" stroke-width="1.5"/>' +
-          '<rect x="321" y="280" width="12" height="56" fill="#C9A24B"/>' +
-          /* Cozy Wooden Sleigh + Ultrasound Frame */
-          '<path d="M126 332 C126 350, 260 350, 268 332" fill="none" stroke="#6E4728" stroke-width="6" stroke-linecap="round"/>' +
-          '<rect x="138" y="286" width="114" height="44" rx="10" fill="#8A5A33" stroke="#5A3921" stroke-width="2"/>' +
-          '<g transform="translate(158 242) rotate(-7)">' +
-            '<rect width="62" height="54" rx="4" fill="#FBF6EC" stroke="#C9A24B" stroke-width="2"/>' +
-            '<rect x="6" y="6" width="50" height="40" rx="2" fill="#1F2421"/>' +
-            '<ellipse cx="31" cy="28" rx="15" ry="11" fill="#A5ADA8" fill-opacity="0.55"/>' +
-            '<circle cx="26" cy="24" r="5" fill="#E8ECE9" fill-opacity="0.8"/>' +
-          '</g>' +
-          /* Tiny Red Baby Booties */
-          '<g transform="translate(194 334)">' +
-            '<path d="M0 16 C0 6, 10 0, 18 4 C24 8, 30 14, 30 22 C30 27, 22 28, 12 28 C4 28, 0 24, 0 16 Z" fill="#9E1B24" stroke="#681318" stroke-width="1.5"/>' +
-            '<circle cx="15" cy="7" r="4.5" fill="#FBF6EC"/>' +
-          '</g>' +
-          '<g transform="translate(232 338)">' +
-            '<path d="M0 16 C0 6, 10 0, 18 4 C24 8, 30 14, 30 22 C30 27, 22 28, 12 28 C4 28, 0 24, 0 16 Z" fill="#9E1B24" stroke="#681318" stroke-width="1.5"/>' +
-            '<circle cx="15" cy="7" r="4.5" fill="#FBF6EC"/>' +
-          '</g>' +
-          /* Warm fairy lights dots */
-          '<circle cx="110" cy="368" r="3" fill="#EBD49A"/><circle cx="290" cy="362" r="3" fill="#EBD49A"/>' +
-          '<circle cx="152" cy="376" r="2.5" fill="#EBD49A"/><circle cx="332" cy="372" r="2.5" fill="#EBD49A"/>' +
-          '</svg>';
-      }
-
-      /* -----------------------------------------
-         RENDER FUNCTIONS
-         ----------------------------------------- */
       function renderCover() {
         document.getElementById('cover-initials').textContent = state.initials;
         document.getElementById('cover-eyebrow').textContent = state.eyebrow;
@@ -1542,10 +1288,7 @@
 
           card.innerHTML =
             '<div class="flip-face flip-front">' +
-              '<div class="polaroid-photo">' +
-                photoHTML +
-                '<span class="polaroid-badge">' + m.badge + '</span>' +
-              '</div>' +
+              '<div class="polaroid-photo">' + photoHTML + '<span class="polaroid-badge">' + m.badge + '</span></div>' +
               '<div class="polaroid-caption">' + escapeHtml(m.caption) + '</div>' +
             '</div>' +
             '<div class="flip-face flip-back">' +
@@ -1554,14 +1297,9 @@
               '<span class="back-hint">TOCA PARA VOLVER</span>' +
             '</div>';
 
-          card.addEventListener('click', function () {
-            card.classList.toggle('is-flipped');
-          });
+          card.addEventListener('click', function () { card.classList.toggle('is-flipped'); });
           card.addEventListener('keydown', function (e) {
-            if (e.key === 'Enter' || e.key === ' ') {
-              e.preventDefault();
-              card.classList.toggle('is-flipped');
-            }
+            if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); card.classList.toggle('is-flipped'); }
           });
 
           scene.appendChild(card);
@@ -1588,25 +1326,12 @@
             (g.saved ? ' saved' : '') +
             (triggerUnlockAnim && index === 2 ? ' just-unlocked' : '');
 
-          var cornerBadge = '';
-          if (isLocked) {
-            cornerBadge = '<span class="gift-corner-badge lock-badge">🔒 Bloqueado</span>';
-          } else if (g.saved) {
-            cornerBadge = '<span class="gift-corner-badge saved-badge">✓ Guardado</span>';
-          }
+          var cornerBadge = isLocked
+            ? '<span class="gift-corner-badge lock-badge">🔒 Bloqueado</span>'
+            : (g.saved ? '<span class="gift-corner-badge saved-badge">✓ Guardado</span>' : '');
 
-          var cardTitle = '';
-          var cardSub = '';
-          if (isLocked) {
-            cardTitle = 'Sorpresa bloqueada';
-            cardSub = 'Abre los dos primeros regalos para desbloquear';
-          } else if (index === 2 && !g.saved) {
-            cardTitle = 'Sorpresa especial 🎁';
-            cardSub = 'Toca para abrir';
-          } else {
-            cardTitle = g.title;
-            cardSub = g.saved ? '✓ Guardado · Toca para volver a leer' : 'Toca para abrir';
-          }
+          var cardTitle = isLocked ? 'Sorpresa bloqueada' : (index === 2 && !g.saved ? 'Sorpresa especial 🎁' : g.title);
+          var cardSub = isLocked ? 'Guarda los dos primeros regalos para desbloquear' : (g.saved ? '✓ Guardado · Toca para volver a leer' : 'Toca para abrir');
 
           btn.innerHTML =
             cornerBadge +
@@ -1616,22 +1341,9 @@
             '<p class="gift-subtext" style="' + (isLocked ? 'color:#6B5F50;' : '') + '">' + escapeHtml(cardSub) + '</p>';
 
           btn.addEventListener('click', function () {
-            if (isLocked) {
-              if (btn.animate) {
-                btn.animate([
-                  { transform: 'translateX(0)' },
-                  { transform: 'translateX(-6px)' },
-                  { transform: 'translateX(6px)' },
-                  { transform: 'translateX(0)' }
-                ], { duration: 280 });
-              }
-              return;
-            }
-            if (g.id === 3) {
-              openGift3Experience();
-            } else {
-              openGiftModal(g.id);
-            }
+            if (isLocked) return;
+            if (g.id === 3) openGift3Experience();
+            else openGiftModal(g.id);
           });
 
           container.appendChild(btn);
@@ -1647,17 +1359,12 @@
         document.getElementById('announce-sub-el').textContent = d.babySub;
 
         var frame = document.getElementById('announce-photo-frame');
-        if (d.photoUrl) {
-          frame.innerHTML = '<img src="' + escapeAttr(d.photoUrl) + '" alt="Vista desde el avión" onerror="this.style.display=\'none\'; this.nextElementSibling.style.display=\'block\';" />' +
-            '<div style="display:none; width:100%; height:100%;">' + tripWindowSVG() + '</div>';
-        } else {
-          frame.innerHTML = tripWindowSVG();
-        }
+        frame.innerHTML = d.photoUrl
+          ? '<img src="' + escapeAttr(d.photoUrl) + '" alt="Vista desde el avión" onerror="this.style.display=\'none\'; this.nextElementSibling.style.display=\'block\';" />' +
+            '<div style="display:none; width:100%; height:100%;">' + tripWindowSVG() + '</div>'
+          : tripWindowSVG();
       }
 
-      /* -----------------------------------------
-         GIFT #3 SCRATCH CARD & REVEAL
-         ----------------------------------------- */
       function initScratchCanvas() {
         var rect = scratchCanvas.parentElement.getBoundingClientRect();
         var w = Math.max(280, Math.round(rect.width));
@@ -1665,7 +1372,6 @@
         scratchCanvas.width = w;
         scratchCanvas.height = h;
 
-        /* Metallic Gold Shimmer Gradient */
         var grad = scratchCtx.createLinearGradient(0, 0, w, h);
         grad.addColorStop(0, '#B98D33');
         grad.addColorStop(0.28, '#EBD49A');
@@ -1677,18 +1383,6 @@
         scratchCtx.fillStyle = grad;
         scratchCtx.fillRect(0, 0, w, h);
 
-        /* Subtle sparkles */
-        for (var i = 0; i < 65; i++) {
-          var sx = Math.random() * w;
-          var sy = Math.random() * h;
-          var sr = Math.random() * 2 + 0.6;
-          scratchCtx.beginPath();
-          scratchCtx.arc(sx, sy, sr, 0, Math.PI * 2);
-          scratchCtx.fillStyle = 'rgba(255, 252, 240, ' + (Math.random() * 0.55 + 0.2) + ')';
-          scratchCtx.fill();
-        }
-
-        /* Center instruction label */
         scratchCtx.fillStyle = '#FFFDF8';
         scratchCtx.shadowColor = 'rgba(92, 66, 12, 0.45)';
         scratchCtx.shadowBlur = 8;
@@ -1719,24 +1413,12 @@
 
         scratchCheckCounter++;
         if (scratchCheckCounter % 6 === 0) {
-          checkScratchProgress();
-        }
-      }
-
-      function checkScratchProgress() {
-        try {
-          var pixels = scratchCtx.getImageData(0, 0, scratchCanvas.width, scratchCanvas.height).data;
-          var transparent = 0;
-          var total = 0;
-          for (var i = 3; i < pixels.length; i += 32) {
-            total++;
-            if (pixels[i] === 0) transparent++;
-          }
-          if (total > 0 && (transparent / total) > 0.38) {
-            revealGift3();
-          }
-        } catch (err) {
-          /* Ignore rare canvas read errors */
+          try {
+            var pixels = scratchCtx.getImageData(0, 0, scratchCanvas.width, scratchCanvas.height).data;
+            var transparent = 0, total = 0;
+            for (var i = 3; i < pixels.length; i += 32) { total++; if (pixels[i] === 0) transparent++; }
+            if (total > 0 && (transparent / total) > 0.38) revealGift3();
+          } catch (err) {}
         }
       }
 
@@ -1755,54 +1437,18 @@
       function openGift3Experience() {
         renderGift3Content();
         gift3Experience.classList.add('visible');
-        if (!scratchInitialized && !state.gift3.scratched) {
-          initScratchCanvas();
-        }
-        setTimeout(function () {
-          gift3Experience.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        }, 80);
+        if (!scratchInitialized && !state.gift3.scratched) initScratchCanvas();
+        setTimeout(function () { gift3Experience.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 80);
       }
 
-      scratchCanvas.addEventListener('pointerdown', function (e) {
-        isScratching = true;
-        scratchAt(getPointerPos(e));
-      });
-      window.addEventListener('pointermove', function (e) {
-        if (!isScratching) return;
-        scratchAt(getPointerPos(e));
-      });
-      window.addEventListener('pointerup', function () {
-        isScratching = false;
-      });
-      scratchCanvas.addEventListener('touchstart', function (e) {
-        isScratching = true;
-        scratchAt(getPointerPos(e));
-      }, { passive: true });
-      scratchCanvas.addEventListener('touchmove', function (e) {
-        if (!isScratching) return;
-        e.preventDefault();
-        scratchAt(getPointerPos(e));
-      }, { passive: false });
-      scratchCanvas.addEventListener('touchend', function () {
-        isScratching = false;
-      });
+      scratchCanvas.addEventListener('pointerdown', function (e) { isScratching = true; scratchAt(getPointerPos(e)); });
+      window.addEventListener('pointermove', function (e) { if (isScratching) scratchAt(getPointerPos(e)); });
+      window.addEventListener('pointerup', function () { isScratching = false; });
+      scratchCanvas.addEventListener('touchstart', function (e) { isScratching = true; scratchAt(getPointerPos(e)); }, { passive: true });
+      scratchCanvas.addEventListener('touchmove', function (e) { if (isScratching) { e.preventDefault(); scratchAt(getPointerPos(e)); } }, { passive: false });
+      scratchCanvas.addEventListener('touchend', function () { isScratching = false; });
 
       revealInstantBtn.addEventListener('click', revealGift3);
-
-      goCertBtn.addEventListener('click', function () {
-        certificateSection.classList.add('visible');
-        setTimeout(function () {
-          certificateSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        }, 60);
-      });
-
-      acceptPromoBtn.addEventListener('click', function () {
-        state.gift3.accepted = !state.gift3.accepted;
-        renderGift3Content();
-        if (state.gift3.accepted) {
-          launchConfetti(120);
-        }
-      });
 
       restartBtn.addEventListener('click', function () {
         coverScreen.style.display = 'flex';
@@ -1812,9 +1458,6 @@
         window.scrollTo({ top: 0, behavior: 'auto' });
       });
 
-      /* -----------------------------------------
-         OPEN ENVELOPE & NAVIGATION
-         ----------------------------------------- */
       openBtn.addEventListener('click', function () {
         mainContent.style.display = 'block';
         coverScreen.classList.add('fade-out');
@@ -1831,9 +1474,6 @@
         if (el) el.scrollIntoView({ behavior: 'smooth' });
       });
 
-      /* -----------------------------------------
-         GIFT MODAL
-         ----------------------------------------- */
       function openGiftModal(id) {
         var gift = state.gifts.find(function (item) { return item.id === id; });
         if (!gift) return;
@@ -1845,14 +1485,9 @@
         giftModal.classList.add('open');
       }
 
-      function closeGiftModal() {
-        giftModal.classList.remove('open');
-      }
-
+      function closeGiftModal() { giftModal.classList.remove('open'); }
       closeGiftModalBtn.addEventListener('click', closeGiftModal);
-      giftModal.addEventListener('click', function (e) {
-        if (e.target === giftModal) closeGiftModal();
-      });
+      giftModal.addEventListener('click', function (e) { if (e.target === giftModal) closeGiftModal(); });
 
       saveGiftBtn.addEventListener('click', function () {
         var previouslyUnlocked = gift3WasUnlocked;
@@ -1863,9 +1498,6 @@
         renderGifts(!previouslyUnlocked && nowUnlocked);
       });
 
-      /* -----------------------------------------
-         CUSTOMIZE MODAL
-         ----------------------------------------- */
       function populateCustomizeModal() {
         document.getElementById('inp-initials').value = state.initials;
         document.getElementById('inp-names').value = state.names;
@@ -1891,24 +1523,17 @@
             var file = e.target.files && e.target.files[0];
             if (!file) return;
             var reader = new FileReader();
-            reader.onload = function (ev) {
-              state.memories[idx].imageUrl = ev.target.result;
-              renderPolaroids();
-            };
+            reader.onload = function (ev) { state.memories[idx].imageUrl = ev.target.result; renderPolaroids(); };
             reader.readAsDataURL(file);
           });
         });
 
-        document.getElementById('custom-gifts-fields').innerHTML = '';
-
         var g3Wrap = document.getElementById('custom-gift3-fields');
         g3Wrap.innerHTML =
-          '<div class="field-group">' +
-            '<div style="display:flex; justify-content:space-between; align-items:center;">' +
-              '<span class="field-label" style="margin:0; color:var(--wine-red);">Foto final (viaje.jpg)</span>' +
-              '<label class="file-btn">Subir foto<input id="inp-baby-photo" type="file" accept="image/*" style="display:none;" /></label>' +
-            '</div>' +
-          '</div>';
+          '<div class="field-group"><div style="display:flex; justify-content:space-between; align-items:center;">' +
+            '<span class="field-label" style="margin:0; color:var(--wine-red);">Foto final (viaje.jpg)</span>' +
+            '<label class="file-btn">Subir foto<input id="inp-baby-photo" type="file" accept="image/*" style="display:none;" /></label>' +
+          '</div></div>';
 
         var babyPhotoInput = document.getElementById('inp-baby-photo');
         if (babyPhotoInput) {
@@ -1916,70 +1541,20 @@
             var file = e.target.files && e.target.files[0];
             if (!file) return;
             var reader = new FileReader();
-            reader.onload = function (ev) {
-              state.gift3.photoUrl = ev.target.result;
-              renderGift3Content();
-            };
+            reader.onload = function (ev) { state.gift3.photoUrl = ev.target.result; renderGift3Content(); };
             reader.readAsDataURL(file);
           });
         }
       }
 
-      function escapeAttr(str) {
-        return String(str).replace(/"/g, '&quot;');
-      }
-
-      function escapeHtml(str) {
-        return String(str).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-      }
-
-      openCustomizeBtn.addEventListener('click', function () {
-        populateCustomizeModal();
-        customizeModal.classList.add('open');
-      });
-
-      closeCustomizeBtn.addEventListener('click', function () {
-        customizeModal.classList.remove('open');
-      });
-
-      customizeModal.addEventListener('click', function (e) {
-        if (e.target === customizeModal) customizeModal.classList.remove('open');
-      });
+      openCustomizeBtn.addEventListener('click', function () { populateCustomizeModal(); customizeModal.classList.add('open'); });
+      closeCustomizeBtn.addEventListener('click', function () { customizeModal.classList.remove('open'); });
+      customizeModal.addEventListener('click', function (e) { if (e.target === customizeModal) customizeModal.classList.remove('open'); });
 
       applyCustomizeBtn.addEventListener('click', function () {
-        state.initials = document.getElementById('inp-initials').value.trim() || 'J&L';
-        state.names = document.getElementById('inp-names').value.trim() || 'Jiho & Loui';
+        state.initials = document.getElementById('inp-initials').value.trim() || 'D&V';
+        state.names = document.getElementById('inp-names').value.trim() || 'Danielle';
         state.subtitle = document.getElementById('inp-subtitle').value.trim();
-
-        state.memories.forEach(function (m, idx) {
-          var c = document.querySelector('[data-cap-idx="' + idx + '"]');
-          var b = document.querySelector('[data-back-idx="' + idx + '"]');
-          if (c) m.caption = c.value;
-          if (b) m.backText = b.value;
-        });
-
-        state.gifts.forEach(function (g, idx) {
-          var t = document.querySelector('[data-gtitle-idx="' + idx + '"]');
-          var m = document.querySelector('[data-gmsg-idx="' + idx + '"]');
-          if (t) g.title = t.value;
-          if (m) g.message = m.value;
-        });
-
-        var g3h = document.getElementById('inp-g3-headline');
-        var g3m = document.getElementById('inp-g3-msg');
-        var g3u = document.getElementById('inp-g3-uncles');
-        var g3b = document.getElementById('inp-g3-badge');
-        var g3d = document.getElementById('inp-g3-duty');
-        var g3bh = document.getElementById('inp-g3-baby');
-        var g3bs = document.getElementById('inp-g3-babysub');
-        if (g3h) state.gift3.revealHeadline = g3h.value;
-        if (g3m) state.gift3.revealMessage = g3m.value;
-        if (g3u) state.gift3.uncleNames = g3u.value;
-        if (g3b) state.gift3.certBadge = g3b.value;
-        if (g3d) state.gift3.certDuty = g3d.value;
-        if (g3bh) state.gift3.babyHeadline = g3bh.value;
-        if (g3bs) state.gift3.babySub = g3bs.value;
-
         renderCover();
         renderPolaroids();
         renderGifts(false);
@@ -1987,22 +1562,11 @@
         customizeModal.classList.remove('open');
       });
 
-      /* Close modals on Escape key */
       document.addEventListener('keydown', function (e) {
-        if (e.key === 'Escape') {
-          closeGiftModal();
-          customizeModal.classList.remove('open');
-        }
+        if (e.key === 'Escape') { closeGiftModal(); customizeModal.classList.remove('open'); }
       });
 
-      /* -----------------------------------------
-         WEB AUDIO API CHRISTMAS MUSIC BOX
-         ----------------------------------------- */
-      var audioCtx = null;
-      var isPlaying = false;
-      var noteTimer = null;
-      var noteIndex = 0;
-
+      var audioCtx = null, isPlaying = false, noteTimer = null, noteIndex = 0;
       var melody = [
         [659.25, 0.36], [659.25, 0.36], [659.25, 0.68],
         [659.25, 0.36], [659.25, 0.36], [659.25, 0.68],
@@ -2019,7 +1583,6 @@
         var note = melody[noteIndex];
         noteIndex = (noteIndex + 1) % melody.length;
         var freq = note[0], dur = note[1];
-
         if (freq > 0) {
           var osc = audioCtx.createOscillator();
           var gain = audioCtx.createGain();
@@ -2041,7 +1604,6 @@
         if (!AudioCtor) return;
         if (!audioCtx) audioCtx = new AudioCtor();
         if (audioCtx.state === 'suspended') audioCtx.resume();
-
         isPlaying = !isPlaying;
         if (isPlaying) {
           iconMuted.style.display = 'none';
@@ -2056,16 +1618,11 @@
         }
       });
 
-      /* -----------------------------------------
-         SNOWFLAKES, GOLD DUST & FESTIVE CONFETTI
-         ----------------------------------------- */
       var snowCanvas = document.getElementById('snow-canvas');
       var snowCtx = snowCanvas.getContext('2d');
       var confettiCanvas = document.getElementById('confetti-canvas');
       var confettiCtx = confettiCanvas.getContext('2d');
-
-      var snowParticles = [];
-      var confettiParticles = [];
+      var snowParticles = [], confettiParticles = [];
 
       function resizeCanvases() {
         snowCanvas.width = window.innerWidth;
@@ -2095,19 +1652,13 @@
         snowCtx.clearRect(0, 0, snowCanvas.width, snowCanvas.height);
         for (var i = 0; i < snowParticles.length; i++) {
           var p = snowParticles[i];
-          p.y += p.vy;
-          p.x += p.vx;
-          if (p.y > snowCanvas.height + 10) {
-            p.y = -10;
-            p.x = Math.random() * snowCanvas.width;
-          }
+          p.y += p.vy; p.x += p.vx;
+          if (p.y > snowCanvas.height + 10) p.y = -10;
           if (p.x < -10) p.x = snowCanvas.width + 10;
           if (p.x > snowCanvas.width + 10) p.x = -10;
           snowCtx.beginPath();
           snowCtx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-          snowCtx.fillStyle = p.isGold
-            ? 'rgba(235, 212, 154, ' + p.alpha + ')'
-            : 'rgba(255, 252, 244, ' + p.alpha + ')';
+          snowCtx.fillStyle = p.isGold ? 'rgba(235, 212, 154, ' + p.alpha + ')' : 'rgba(255, 252, 244, ' + p.alpha + ')';
           snowCtx.fill();
         }
         requestAnimationFrame(drawSnow);
@@ -2136,15 +1687,8 @@
         confettiCtx.clearRect(0, 0, confettiCanvas.width, confettiCanvas.height);
         for (var i = confettiParticles.length - 1; i >= 0; i--) {
           var c = confettiParticles[i];
-          c.vy += 0.22;
-          c.x += c.vx;
-          c.y += c.vy;
-          c.rot += c.vrot;
-          c.life -= 0.012;
-          if (c.life <= 0) {
-            confettiParticles.splice(i, 1);
-            continue;
-          }
+          c.vy += 0.22; c.x += c.vx; c.y += c.vy; c.rot += c.vrot; c.life -= 0.012;
+          if (c.life <= 0) { confettiParticles.splice(i, 1); continue; }
           confettiCtx.save();
           confettiCtx.translate(c.x, c.y);
           confettiCtx.rotate((c.rot * Math.PI) / 180);
@@ -2156,9 +1700,6 @@
         if (confettiParticles.length > 0) requestAnimationFrame(drawConfetti);
       }
 
-      /* -----------------------------------------
-         INIT
-         ----------------------------------------- */
       window.addEventListener('resize', resizeCanvases);
       resizeCanvases();
       initSnow();
@@ -2171,4 +1712,3 @@
   </script>
 </body>
 </html>
-```
