@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feliz Navidad · D&amp;V</title>
+  <style>
+    :root {
+      --bg-top: #122b22;
+      --bg-bot: #0b1b15;
+      --card: #fbf6ec;
+      --card-soft: #f5ede0;
+      --ink: #241d17;
+      --muted: #6c5f52;
+      --gold: #c9a24b;
+      --gold-dark: #9c7728;
+      --wine: #8b1e24;
+      --wine-dark: #651217;
+      --border: rgba(201, 162, 75, 0.35);
+    }
+
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--ink);
+      background: radial-gradient(circle at top, var(--bg-top), var(--bg-bot));
+      overflow-x: hidden;
+    }
+
+    /* Copos suaves */
+    #snow {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    /* Botón música */
+    .audio-btn {
+      position: fixed;
+      top: 16px;
+      right: 16px;
+      z-index: 60;
+      width: 44px;
+      height: 44px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(251, 246, 236, 0.94);
+      color: var(--wine);
+      font-size: 18px;
+      cursor: pointer;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.28);
+    }
+
+    /* Portada tipo sobre */
+    #envelope-screen {
+      position: relative;
+      z-index: 10;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    #envelope-screen.hidden { display: none; }
+
+    .envelope-card {
+      width: 100%;
+      max-width: 430px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 36px 26px 32px;
+      text-align: center;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.45);
+      position: relative;
+    }
+
+    .wax-seal {
+      width: 78px;
+      height: 78px;
+      margin: 0 auto 18px;
+      border-radius: 999px;
+      background: radial-gradient(circle at 30% 30%, #b82932, var(--wine-dark));
+      border: 2px solid #e3c274;
+      color: #f7e3a8;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      font-style: italic;
+      box-shadow: 0 10px 24px rgba(0,0,0,0.3);
+    }
+
+    .kicker {
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 11px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold-dark);
+      margin: 0 0 8px;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: 36px;
+      font-weight: 500;
+      color: var(--wine);
+    }
+
+    .lead {
+      margin: 0 auto 24px;
+      max-width: 34ch;
+      font-size: 15px;
+      line-height: 1.55;
+      color: var(--muted);
+    }
+
+    .btn-gold {
+      appearance: none;
+      border: none;
+      border-radius: 999px;
+      padding: 14px 28px;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #fff;
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      cursor: pointer;
+      box-shadow: 0 10px 24px rgba(156, 119, 40, 0.35);
+    }
+    .btn-gold:active { transform: scale(0.98); }
+
+    /* Contenido principal */
+    #gift-content {
+      position: relative;
+      z-index: 10;
+      max-width: 540px;
+      margin: 0 auto;
+      padding: 48px 18px 80px;
+    }
+    #gift-content.hidden { display: none; }
+
+    .section-head {
+      text-align: center;
+      color: var(--card);
+      margin: 36px 0 18px;
+    }
+    .section-head h2 {
+      margin: 4px 0 6px;
+      font-size: 30px;
+      font-weight: 500;
+    }
+    .section-head p {
+      margin: 0;
+      font-size: 14px;
+      color: rgba(251, 246, 236, 0.78);
+    }
+
+    /* Polaroids giratorias */
+    .polaroid {
+      perspective: 1100px;
+      margin-bottom: 20px;
+      cursor: pointer;
+    }
+    .polaroid-inner {
+      position: relative;
+      transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+      transform-style: preserve-3d;
+    }
+    .polaroid.flipped .polaroid-inner { transform: rotateY(180deg); }
+
+    .polaroid-face {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px 14px 20px;
+      backface-visibility: hidden;
+      box-shadow: 0 16px 36px rgba(0,0,0,0.35);
+    }
+    .polaroid-face img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      border-radius: 10px;
+      display: block;
+    }
+    .caption {
+      margin-top: 14px;
+      text-align: center;
+      font-size: 21px;
+      font-style: italic;
+      color: var(--wine);
+    }
+    .flip-tag {
+      position: absolute;
+      right: 24px;
+      bottom: 74px;
+      background: rgba(20, 20, 20, 0.68);
